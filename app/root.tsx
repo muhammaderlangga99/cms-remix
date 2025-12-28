@@ -23,6 +23,15 @@ export const links: Route.LinksFunction = () => [
   },
 ];
 
+export const meta: Route.MetaFunction = () => [
+  { title: "Remix CMS + Directus" },
+  {
+    name: "description",
+    content:
+      "Starter kit Remix dengan Directus backend, session httpOnly, dan alur role writer/editor/admin.",
+  },
+];
+
 export function Layout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en">
@@ -32,7 +41,7 @@ export function Layout({ children }: { children: React.ReactNode }) {
         <Meta />
         <Links />
       </head>
-      <body>
+      <body className="min-h-screen bg-slate-950 text-slate-100 antialiased">
         {children}
         <ScrollRestoration />
         <Scripts />
