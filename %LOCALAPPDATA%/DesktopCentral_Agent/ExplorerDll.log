@@ -1,0 +1,7 @@
+﻿Date	Time	Severity	PID	TID	Function	Message
+28-12-2025	19:13:57.177	 INFO	 23852	 20228	DllMain	"DLL_PROCESS_ATTACH Mon Oct  7 21:44:09 2024 11.3.2428.18"
+28-12-2025	19:13:57.178	 INFO	 23852	 24008	LateInitialization	"Intialization..."
+28-12-2025	19:13:57.179	 INFO	 23852	 24008	LateInitialization	"Exe = C:\Program Files\Git\usr\bin\sh.exe"
+28-12-2025	19:13:57.179	 INFO	 23852	 24008	LateInitialization	"IsExplorer = 0"
+28-12-2025	19:13:57.180	 INFO	 23852	 24008	Edlp::Path::InitializeExcludedPathPatterns	"Windows drive = C:"
+28-12-2025	19:13:57.181	 INFO	 23852	 24008	LateInitialization	"Intialization finished"
